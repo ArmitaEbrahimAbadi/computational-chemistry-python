@@ -108,7 +108,7 @@ Checking possible hydrogen-bond interactions in a carbonic anhydrase-ligand comp
 - GaussView
 - Protein Data Bank (PDB) structures
 
-## One of the Molecular Systems
+## The Molecular Systems
 
 Several of the examples in the repository (notebooks 9 through 12) use the carbonic anhydrase structure 6T7U from the Protein Data Bank.
 

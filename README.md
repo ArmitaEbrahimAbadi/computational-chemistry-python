@@ -110,11 +110,11 @@ Checking possible hydrogen-bond interactions in a carbonic anhydrase-ligand comp
 
 ## One of the Molecular Systems
 
-One of the examples in the repository uses the carbonic anhydrase structure 6T7U from the Protein Data Bank.
+Several of the examples in the repository (notebooks 9 through 12) use the carbonic anhydrase structure 6T7U from the Protein Data Bank.
 
 I used VMD to extract the X33 ligand from the structure and then prepared it further in GaussView, with which I added hydrogen atoms (since the originally extracted ligand contained only the heavy-atom structure). From there, I used Python for some of the molecular analysis.
 
-I also ran single-point DFT calculations with ORCA on systems including water and the X33 ligand and used the output to look at electronic properties.
+I also ran single-point DFT calculations with ORCA on systems including water (a structure from earlier notebooks) and the X33 ligand and used the output to look at electronic properties.
 
 ## Resources
 
@@ -140,7 +140,7 @@ I’d like to keep extending the repository when I have a useful chemistry probl
 - Additional computational medicinal chemistry examples
 - More advanced computational methods
 
-For now, though, the main goal of the repository is pretty simple: learn Python by actually using it for chemistry rather than just doing generic programming exercises or endlessly studying notebooks.
+For now, though, the main goal of the repository is pretty simple: learn Python by actually using it for chemistry rather than just doing generic programming exercises or endlessly studying textbooks.
 
 ## Current Status
 

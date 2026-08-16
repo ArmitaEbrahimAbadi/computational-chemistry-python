@@ -1,0 +1,63 @@
+%chk=C:\Users\Asan_Motor\Desktop\computational-chemistry-python\data\X33_ligand_H.chk
+# hf/3-21g geom=connectivity
+
+Title Card Required
+
+0 2
+ O(PDBName=O1,ResName=X33,ResNum=302_A)               16.18443103    2.93212192   18.11144440
+ S(PDBName=S,ResName=X33,ResNum=302_A)                15.59898523    2.97456763   16.76415982
+ O(PDBName=O2,ResName=X33,ResNum=302_A)               14.24617730    3.54424236   16.83561311
+ N(PDBName=N,ResName=X33,ResNum=302_A)                15.52444466    1.53206002   16.18531380
+ C(PDBName=C5,ResName=X33,ResNum=302_A)               16.61369079    3.98604382   15.70789823
+ C(PDBName=C4,ResName=X33,ResNum=302_A)               16.00019968    4.03052286   14.29607307
+ C(PDBName=C3,ResName=X33,ResNum=302_A)               16.87809101    4.90562023   13.38222878
+ C(PDBName=C1,ResName=X33,ResNum=302_A)               16.95186035    6.33320311   13.95508584
+ B(PDBName=B6,ResName=X33,ResNum=302_A)               18.15182427    6.99903439   13.08746412
+ B(PDBName=B11,ResName=X33,ResNum=302_A)              18.35777978    8.64149947   13.90427979
+ B(PDBName=B5,ResName=X33,ResNum=302_A)               18.07246352    7.13453099   14.82893159
+ B(PDBName=B12,ResName=X33,ResNum=302_A)              16.73752853    9.43795641   13.73397568
+ B(PDBName=B7,ResName=X33,ResNum=302_A)               17.54382148    8.62856827   12.32425553
+ B(PDBName=B10,ResName=X33,ResNum=302_A)              17.17991973    8.62944593   15.26992887
+ B(PDBName=B4,ResName=X33,ResNum=302_A)               16.38937690    7.04448708   15.36005551
+ B(PDBName=B9,ResName=X33,ResNum=302_A)               15.52747601    8.50041518   14.59662503
+ B(PDBName=B3,ResName=X33,ResNum=302_A)               15.45086961    6.95187742   13.93079395
+ B(PDBName=B8,ResName=X33,ResNum=302_A)               15.74218364    8.23755612   12.76431140
+ C(PDBName=C2,ResName=X33,ResNum=302_A)               16.88011066    7.23821102   12.20040732
+ H(PDBName=H,ResName=X33,ResNum=302_A)                15.85175359    0.75819363   16.72753116
+ H(PDBName=1H5,ResName=X33,ResNum=302_A)              16.66494611    4.97793582   16.10592229
+ H(PDBName=2H5,ResName=X33,ResNum=302_A)              17.59865573    3.57126975   15.65587386
+ H(PDBName=1H4,ResName=X33,ResNum=302_A)              15.01523474    4.44529692   14.34809745
+ H(PDBName=2H4,ResName=X33,ResNum=302_A)              15.94894436    3.03863086   13.89804901
+ H(PDBName=1H3,ResName=X33,ResNum=302_A)              17.86305595    4.49084617   13.33020440
+ H(PDBName=2H3,ResName=X33,ResNum=302_A)              16.45183420    4.93652450   12.40128532
+ H(PDBName=H2,ResName=X33,ResNum=302_A)               16.53788334    6.51525022   11.48969771
+
+ 1 2 2.0
+ 2 3 2.0 4 1.5 5 1.0
+ 3
+ 4 20 1.0
+ 5 6 1.0 21 1.0 22 1.0
+ 6 7 1.0 23 1.0 24 1.0
+ 7 8 1.0 25 1.0 26 1.0
+ 8 9 1.0 11 1.0 15 1.0 17 1.0
+ 9 10 1.0 11 1.0 13 1.0 19 1.0
+ 10 11 1.0 12 1.0 13 1.0 14 1.0
+ 11 14 1.0 15 1.0
+ 12 13 1.0 14 1.0 16 1.0 18 1.0
+ 13 18 1.0 19 1.0
+ 14 15 1.0 16 1.0
+ 15 16 1.0 17 1.0
+ 16 17 1.0 18 1.0
+ 17 18 1.0
+ 18 19 1.0
+ 19 27 1.0
+ 20
+ 21
+ 22
+ 23
+ 24
+ 25
+ 26
+ 27
+
+
